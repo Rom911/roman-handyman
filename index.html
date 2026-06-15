@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roman Labonin — Montering • Maling • Vedlikehold</title>
+  <meta name="description" content="Roman Labonin tilbyr møbelmontering, maling, oppheng og små reparasjoner i Bærum og Asker.">
+  <style>
+    :root {
+      --navy: #143154;
+      --blue: #2b5f92;
+      --text: #172033;
+      --muted: #667085;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: white;
+      border-radius: 24px;
+      padding: 46px 34px;
+      box-shadow: 0 16px 40px rgba(20,49,84,.18);
+    }
+    .logo {
+      width: 58px;
+      height: 58px;
+      border: 3px solid white;
+      border-bottom: 0;
+      transform: rotate(45deg);
+      margin-bottom: 30px;
+      opacity: .95;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 7vw, 70px);
+      letter-spacing: .04em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+    .tagline {
+      margin: 18px 0 0;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      opacity: .95;
+    }
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      background: white;
+      color: var(--navy);
+    }
+    .btn.secondary {
+      background: rgba(255,255,255,.16);
+      color: white;
+      border: 1px solid rgba(255,255,255,.35);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 10px 28px rgba(16,24,40,.08);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 26px;
+      color: var(--navy);
+    }
+    ul {
+      padding-left: 0;
+      margin: 0;
+      list-style: none;
+    }
+    li {
+      padding: 9px 0;
+      border-bottom: 1px solid #edf0f4;
+    }
+    li:last-child { border-bottom: 0; }
+    li:before {
+      content: "✓";
+      color: var(--navy);
+      font-weight: 700;
+      margin-right: 10px;
+    }
+    .muted { color: var(--muted); }
+    .contact {
+      font-size: 20px;
+      font-weight: 700;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 26px;
+      font-size: 14px;
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      header { padding: 36px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"></div>
+      <h1>Roman<br>Labonin</h1>
+      <p class="tagline">Montering • Maling • Vedlikehold</p>
+      <div class="cta">
+        <a class="btn" href="tel:+4748908533">Ring: 489 08 533</a>
+        <a class="btn secondary" href="sms:+4748908533">Send SMS</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Tjenester</h2>
+        <ul>
+          <li>Møbelmontering</li>
+          <li>IKEA-garderober og skap</li>
+          <li>Maling av vegger og tak</li>
+          <li>Oppheng av gardiner, speil og bilder</li>
+          <li>Montering av lamper og TV-fester</li>
+          <li>Små reparasjoner og vedlikehold</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Kontakt</h2>
+        <p class="contact">Telefon: <a href="tel:+4748908533">489 08 533</a></p>
+        <p class="muted">Område: Bærum • Asker</p>
+        <p>Pålitelig, nøyaktig og ryddig arbeid. Jeg tar med eget verktøy og avtaler pris og tid på forhånd.</p>
+      </div>
+
+      <div class="card">
+        <h2>Om meg</h2>
+        <p>Jeg hjelper med praktiske oppgaver hjemme: montering, maling, oppheng og enklere vedlikehold.</p>
+        <p class="muted">Ta gjerne kontakt på SMS eller telefon for en kort avklaring av oppdraget.</p>
+      </div>
+
+      <div class="card">
+        <h2>Arbeidsområde</h2>
+        <p>Jeg tar hovedsakelig oppdrag i <strong>Bærum</strong> og <strong>Asker</strong>.</p>
+        <p class="muted">Andre områder kan avtales ved behov.</p>
+      </div>
+    </section>
+
+    <footer>
+      © Roman Labonin — Montering • Maling • Vedlikehold
+    </footer>
+  </div>
+</body>
+</html>
